@@ -8,3 +8,5 @@ Chrome extension that automatically turns on Google Docs' built-in "Display word
 
 1. Open `chrome://extensions` and turn on Developer mode.
 2. Click **Load unpacked** and choose this folder.
+
+# 600+ Installs on Chrome!!!
